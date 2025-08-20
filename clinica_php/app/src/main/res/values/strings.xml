@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">clinica</string>
+    <string name="nombre">nombre</string>
+    <string name="Ape">Apellidos</string>
+    <string name="Nom">Nombre</string>
+    <string name="con">Contacto</string>
+    <string name="pad">Padecimiento</string>
+    <string name="fol">Folio</string>
+    <string name="repa">Registrar Paciente</string>
+    <string name="ed">Edad</string>
+    <string-array name="opciones_sexo">
+        <item>Masculino</item>
+        <item>Femenino</item>
+        <item>Otro</item>
+    </string-array>
+</resources>

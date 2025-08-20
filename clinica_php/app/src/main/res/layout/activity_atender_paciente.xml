@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fon"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvDatos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="#000"
+            android:paddingBottom="16dp"
+            android:gravity="center" />
+
+        <EditText
+            android:id="@+id/etMedicamento"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:hint="Medicamento a tomar"
+            android:minHeight="48dp"
+            android:textColor="@color/black"
+            android:paddingVertical="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Seleccione horario"
+            android:textStyle="bold"
+            android:paddingTop="12dp"
+            android:textColor="@color/black"
+            android:paddingBottom="4dp"
+            android:gravity="center" />
+
+        <Spinner
+            android:id="@+id/spinnerHorario"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:textColor="@color/black"
+            android:paddingVertical="12dp" />
+
+        <EditText
+            android:id="@+id/etHorario"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:hint="Escribe otro horario"
+            android:visibility="gone"
+            android:minHeight="48dp"
+            android:paddingVertical="12dp" />
+
+        <EditText
+            android:id="@+id/etObservacion"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:hint="Observaciones"
+            android:minLines="3"
+            android:minHeight="48dp"
+            android:gravity="top"
+            android:textColor="@color/black"
+            android:paddingTop="8dp"
+            android:paddingBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnGuardarCita"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="Guardar cita"
+            android:minHeight="48dp"
+            android:textColor="@color/white"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#000080" />
+
+    </LinearLayout>
+</ScrollView>
